@@ -43,6 +43,38 @@
  },
  "videos": [
   {
+   "id": "1FNOENIA5dU",
+   "title": "The Manga That Motivated an Entire Generation to Work",
+   "channel": "chris LR",
+   "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
+   "published": "2026-12-04T18:57:40+00:00",
+   "short": false
+  },
+  {
+   "id": "kUgwr94Fjok",
+   "title": "The Most PERFECT Villain: The Wolf of Wall Street",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-04T18:57:40+00:00",
+   "short": false
+  },
+  {
+   "id": "kBjfJi81tlI",
+   "title": "Memory Champion: The Habit I Should Have Started Sooner",
+   "channel": "Céline De Luca | Memory Athlete",
+   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
+   "published": "2026-12-04T18:57:40+00:00",
+   "short": false
+  },
+  {
+   "id": "e8mNL20Mu4M",
+   "title": "The FULL Guide to Improving THEORY OF MIND (The Power of Psychology)",
+   "channel": "Power IQ",
+   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
+   "published": "2026-12-04T18:57:40+00:00",
+   "short": false
+  },
+  {
    "id": "D9R7jVfbZuo",
    "title": "284",
    "channel": "Lucas Hof",
@@ -339,14 +371,6 @@
    "short": false
   },
   {
-   "id": "fOGKzYvuQ_o",
-   "title": "Here are the WORST POPULAR self-development tips (PART 2)",
-   "channel": "Céline De Luca | Memory Athlete",
-   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
-   "published": "2026-11-23T03:38:50+00:00",
-   "short": false
-  },
-  {
    "id": "VmlfHnsQQZY",
    "title": "282",
    "channel": "Lucas Hof",
@@ -364,7 +388,7 @@
   },
   {
    "id": "UN7o8IYPiD0",
-   "title": "Why You Should NEVER Fall In Love Too Fast",
+   "title": "The Love of Your Life Doesn't Exist - 500 Days of Summer",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-11-20T20:27:12+00:00",
@@ -592,14 +616,6 @@
    "channel": "Power IQ",
    "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
    "published": "2026-10-30T20:40:56+00:00",
-   "short": false
-  },
-  {
-   "id": "G1xMJcsZ8dM",
-   "title": "How to Get to Hobin Yoo's Level In a Year (Viral Hit Guide)",
-   "channel": "Power IQ",
-   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
-   "published": "2026-10-30T20:40:55+00:00",
    "short": false
   },
   {
@@ -988,7 +1004,7 @@
   },
   {
    "id": "6loO1gjxHTw",
-   "title": "Les ASTÉROÏDES qu’on ne PEUT PAS voir (ils viennent du Soleil)",
+   "title": "Le prochain IMPACT n’est qu’une QUESTION de TEMPS",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:11+00:00",
@@ -1007,14 +1023,6 @@
    "title": "Why are racing games slow?",
    "channel": "TRY",
    "channelId": "UCdV6JBe40vqPQOsG4boS5zQ",
-   "published": "2026-10-26T09:59:10+00:00",
-   "short": false
-  },
-  {
-   "id": "lhLICrV6DbY",
-   "title": "Why do toxic people have more friends than you?",
-   "channel": "chris LR",
-   "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:10+00:00",
    "short": false
   },
@@ -1087,14 +1095,6 @@
    "title": "Les pires souffrances",
    "channel": "Lacrimosophia",
    "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
-   "published": "2026-10-26T09:59:07+00:00",
-   "short": false
-  },
-  {
-   "id": "fu_BpbVwoOc",
-   "title": "The Perfect Villain: Hans Landa",
-   "channel": "Laganne",
-   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-26T09:59:07+00:00",
    "short": false
   },
@@ -2203,5 +2203,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-04T09:59:01+00:00"
+ "updated": "2026-12-04T18:57:40+00:00"
 }
