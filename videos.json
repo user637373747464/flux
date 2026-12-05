@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "5n1c0xCiDd4",
+   "title": "You're working hard on shitty ideas",
+   "channel": "Lucas Hof",
+   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
+   "published": "2026-12-05T18:44:11+00:00",
+   "short": false
+  },
+  {
    "id": "1FNOENIA5dU",
    "title": "The Manga That Motivated an Entire Generation to Work",
    "channel": "chris LR",
@@ -184,14 +192,6 @@
    "channel": "Lucas Hof",
    "channelId": "UCJoLShltMmdcYh7O4jikOgg",
    "published": "2026-11-28T01:38:29+00:00",
-   "short": false
-  },
-  {
-   "id": "1oZGyaNgn-U",
-   "title": "Your Life Operates in Seasons, Choose Yours",
-   "channel": "Lucas Hof",
-   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
-   "published": "2026-11-28T01:38:28+00:00",
    "short": false
   },
   {
@@ -708,7 +708,7 @@
   },
   {
    "id": "HWTLM_lmUBU",
-   "title": "This Phenomenon Is Destroying Modern Man",
+   "title": "Ce Phénomène est en train de Détruire L'Homme Moderne",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:18+00:00",
@@ -1004,7 +1004,7 @@
   },
   {
    "id": "6loO1gjxHTw",
-   "title": "Le prochain IMPACT n’est qu’une QUESTION de TEMPS",
+   "title": "Le JOUR où NOUS N’AVIONS AUCUNE CHANCE (Chelyabinsk, 2013)",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:11+00:00",
@@ -2203,5 +2203,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-05T01:43:26+00:00"
+ "updated": "2026-12-05T18:44:11+00:00"
 }
