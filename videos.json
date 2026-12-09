@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "8iWpBiAg_uI",
+   "title": "Creating MATTER out of thin air (and it’s possible)",
+   "channel": "Christophe Pauly",
+   "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
+   "published": "2026-12-09T02:41:17+00:00",
+   "short": false
+  },
+  {
    "id": "5n1c0xCiDd4",
    "title": "The More You Grind, The Less You Progress",
    "channel": "Lucas Hof",
@@ -1035,14 +1043,6 @@
    "short": false
   },
   {
-   "id": "9hXNoTlvrPc",
-   "title": "The NIGHT is NOT BLACK: the cosmological PROOF",
-   "channel": "Christophe Pauly",
-   "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
-   "published": "2026-10-26T09:59:10+00:00",
-   "short": false
-  },
-  {
    "id": "x0pN_VMFsII",
    "title": "Le silence de la haine",
    "channel": "Lacrimosophia",
@@ -1460,7 +1460,7 @@
   },
   {
    "id": "oLmyX8r2oIU",
-   "title": "CETTE VIDÉO VA TESTER TON FOCUS #2 (j'arrête tout sur YouTube)",
+   "title": "THIS VIDEO WILL TEST YOUR FOCUS #2 (I'm quitting everything on YouTube)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:26+00:00",
@@ -2203,5 +2203,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-08T17:04:59+00:00"
+ "updated": "2026-12-09T02:41:17+00:00"
 }
