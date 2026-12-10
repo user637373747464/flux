@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "zSk5uOXGMqo",
+   "title": "Les dimensions expliquées par un stickman (qui souffre (à peine (il s'y fera))).",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-10T22:26:35+00:00",
+   "short": false
+  },
+  {
    "id": "7gEmr4YZn4k",
    "title": "How to Research ANY Topic",
    "channel": "Power IQ",
@@ -372,7 +380,7 @@
   },
   {
    "id": "rfcG74s14l8",
-   "title": "The Secret of Memory Champions Against AI",
+   "title": "Le secret des champions de mémoire contre l’IA",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:57+00:00",
@@ -1924,7 +1932,7 @@
   },
   {
    "id": "89JfHJt1Mho",
-   "title": "272FINAL2",
+   "title": "Comment trouver du temps pour tout (vraiment tout)",
    "channel": "Lucas Hof",
    "channelId": "UCJoLShltMmdcYh7O4jikOgg",
    "published": "2026-09-26T15:45:14+00:00",
@@ -2203,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-10T05:58:35+00:00"
+ "updated": "2026-12-10T22:26:35+00:00"
 }
