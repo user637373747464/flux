@@ -43,6 +43,38 @@
  },
  "videos": [
   {
+   "id": "gIpnjodeWxA",
+   "title": "Learn to be focused (before it's too late)",
+   "channel": "chris LR",
+   "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
+   "published": "2026-12-12T04:34:53+00:00",
+   "short": false
+  },
+  {
+   "id": "gd2KyBM6awU",
+   "title": "You're Not Much of a Talker, Are You",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-12T04:34:53+00:00",
+   "short": false
+  },
+  {
+   "id": "9Msyrzm7Pow",
+   "title": "The Dopamine Iceberg",
+   "channel": "Lucas Hof",
+   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
+   "published": "2026-12-12T04:34:53+00:00",
+   "short": false
+  },
+  {
+   "id": "vOpAb_RVXm8",
+   "title": "Why You Can't Explain What You Read",
+   "channel": "Céline De Luca | Memory Athlete",
+   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
+   "published": "2026-12-12T04:34:53+00:00",
+   "short": false
+  },
+  {
    "id": "zSk5uOXGMqo",
    "title": "Les dimensions expliquées par un stickman (qui souffre (à peine (il s'y fera))).",
    "channel": "EGO",
@@ -88,14 +120,6 @@
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-09T15:34:32+00:00",
-   "short": false
-  },
-  {
-   "id": "AZxh8Gfm2VM",
-   "title": "HOW TO READ AND MEMORIZE A BOOK IN 1 HOUR? (without speed reading)",
-   "channel": "Céline De Luca | Memory Athlete",
-   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
-   "published": "2026-12-09T15:34:31+00:00",
    "short": false
   },
   {
@@ -248,14 +272,6 @@
    "channel": "Lucas Hof",
    "channelId": "UCJoLShltMmdcYh7O4jikOgg",
    "published": "2026-11-28T01:38:30+00:00",
-   "short": false
-  },
-  {
-   "id": "eR6fy9UsU9o",
-   "title": "200 seconds to convince you to put down your phone.",
-   "channel": "Lucas Hof",
-   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
-   "published": "2026-11-28T01:38:29+00:00",
    "short": false
   },
   {
@@ -884,7 +900,7 @@
   },
   {
    "id": "AHw6eEV9fcY",
-   "title": "The FORGOTTEN method to make everyone respect you",
+   "title": "La méthode OUBLIÉE pour que tout le monde te respecte",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:14+00:00",
@@ -964,7 +980,7 @@
   },
   {
    "id": "wKzqt8_w-_M",
-   "title": "How to Pass Your Finals Without Studying Too Much (For Real)",
+   "title": "Réussir son BAC sans trop Réviser (pour de vrai)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:12+00:00",
@@ -999,14 +1015,6 @@
    "title": "THE INCREDIBLE way MINECRAFT works",
    "channel": "TRY",
    "channelId": "UCdV6JBe40vqPQOsG4boS5zQ",
-   "published": "2026-10-26T09:59:11+00:00",
-   "short": false
-  },
-  {
-   "id": "2Gf4E-M2kRo",
-   "title": "What Video Games Say About You",
-   "channel": "chris LR",
-   "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:11+00:00",
    "short": false
   },
@@ -1087,14 +1095,6 @@
    "title": "You don't like video games anymore",
    "channel": "TRY",
    "channelId": "UCdV6JBe40vqPQOsG4boS5zQ",
-   "published": "2026-10-26T09:59:08+00:00",
-   "short": false
-  },
-  {
-   "id": "MznosFR7Gx8",
-   "title": "Le Problème de Michael Scott - The Office",
-   "channel": "Laganne",
-   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-26T09:59:08+00:00",
    "short": false
   },
@@ -1420,7 +1420,7 @@
   },
   {
    "id": "7YWRjug6KSY",
-   "title": "The ONLY DETAIL Holding You Back From Success in 2026",
+   "title": "Le SEUL DÉTAIL qui T'empêche de Réussir Ta vie en 2026",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:27+00:00",
@@ -1700,7 +1700,7 @@
   },
   {
    "id": "chaItmgCjuI",
-   "title": "How to Stop Stressing (Forever)",
+   "title": "Comment arrêter de Stresser (pour toujours)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:21+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-11T11:44:35+00:00"
+ "updated": "2026-12-12T04:34:53+00:00"
 }
