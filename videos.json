@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "thu-eGCkD1A",
+   "title": "The COMPLETE Guide to Intelligence",
+   "channel": "Power IQ",
+   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
+   "published": "2026-12-15T11:43:48+00:00",
+   "short": false
+  },
+  {
    "id": "eGFQCV2tTJY",
    "title": "How could you not play Geometry Dash?",
    "channel": "TRY",
@@ -188,7 +196,7 @@
   },
   {
    "id": "7gEmr4YZn4k",
-   "title": "How to Research ANY Topic",
+   "title": "How To Become Dangerously Self-Educated (Deep Research Guide)",
    "channel": "Power IQ",
    "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
    "published": "2026-12-09T15:35:00+00:00",
@@ -220,7 +228,7 @@
   },
   {
    "id": "ecbI60rNpqQ",
-   "title": "7 Tips to Remember Better (Without Memory Techniques!)",
+   "title": "7 Conseils Pour Mieux Mémoriser (sans techniques de mémorisation !)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-09T15:34:32+00:00",
@@ -532,7 +540,7 @@
   },
   {
    "id": "UN7o8IYPiD0",
-   "title": "It’s Not You, It’s Me",
+   "title": "Why You Should NEVER Fall in Love Too Fast",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-11-20T20:27:12+00:00",
@@ -744,14 +752,6 @@
    "channel": "Power IQ",
    "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
    "published": "2026-10-30T20:40:58+00:00",
-   "short": false
-  },
-  {
-   "id": "RgPxnHv84h4",
-   "title": "How to Train Like Daniel Park and TRANSFORM (Full Lookism Guide)",
-   "channel": "Power IQ",
-   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
-   "published": "2026-10-30T20:40:57+00:00",
    "short": false
   },
   {
@@ -1052,7 +1052,7 @@
   },
   {
    "id": "TS8MkBMoK2M",
-   "title": "The Movie That Goes Way Too Far",
+   "title": "The True Genius of Everything Everywhere All at Once",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-26T09:59:11+00:00",
@@ -1092,7 +1092,7 @@
   },
   {
    "id": "Fq6YWqxxaSU",
-   "title": "Pourquoi On Se Sent Vide ?",
+   "title": "Le Désir De Ne Pas Exister",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-26T09:59:09+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-14T14:30:42+00:00"
+ "updated": "2026-12-15T11:43:48+00:00"
 }
