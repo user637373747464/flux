@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "I7bf0lCDOh0",
+   "title": "Stop Being Realistic, or Settle for an Average Life",
+   "channel": "Lucas Hof",
+   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
+   "published": "2026-12-17T16:51:12+00:00",
+   "short": false
+  },
+  {
    "id": "thu-eGCkD1A",
    "title": "The COMPLETE Guide to Intelligence",
    "channel": "Power IQ",
@@ -164,7 +172,7 @@
   },
   {
    "id": "gd2KyBM6awU",
-   "title": "You're Not Much of a Talker, Are You",
+   "title": "\"You're not very talkative, are you?\"",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-12T04:34:53+00:00",
@@ -379,14 +387,6 @@
    "short": false
   },
   {
-   "id": "URRq9Jv3ieg",
-   "title": "You already know what you should be doing.",
-   "channel": "Lucas Hof",
-   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
-   "published": "2026-11-28T01:38:30+00:00",
-   "short": false
-  },
-  {
    "id": "KnOauYNYgt4",
    "title": "The Bias That Makes People Want to Open Up to You",
    "channel": "chris LR",
@@ -508,7 +508,7 @@
   },
   {
    "id": "rfcG74s14l8",
-   "title": "Le secret des champions de mémoire contre l’IA",
+   "title": "The Secret of Memory Champions Against AI",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:57+00:00",
@@ -844,7 +844,7 @@
   },
   {
    "id": "Oae8h_5qTeY",
-   "title": "The CRAZY PLAN to CONTROL EARTH across the GALAXY",
+   "title": "The CRAZY PLAN to STEER EARTH across the GALAXY",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:18+00:00",
@@ -876,7 +876,7 @@
   },
   {
    "id": "t5cAMdBB7-M",
-   "title": "Can we BUILD a WORLD-SHIP?",
+   "title": "Can We BUILD a GENERATION SHIP?",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:17+00:00",
@@ -924,7 +924,7 @@
   },
   {
    "id": "SE55b7XQK8c",
-   "title": "T'es pas perdu. T'es Juste en train de Douter",
+   "title": "You're not lost. You're just doubting.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:15+00:00",
@@ -940,7 +940,7 @@
   },
   {
    "id": "HtfUGUXvtTo",
-   "title": "The plan to destroy the internet has already begun (and it's terrifying).",
+   "title": "The PLAN to DESTROY the INTERNET has ALREADY begun (and it's terrifying)",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:15+00:00",
@@ -1020,7 +1020,7 @@
   },
   {
    "id": "wKzqt8_w-_M",
-   "title": "Réussir son BAC sans trop Réviser (pour de vrai)",
+   "title": "How to Pass Your Finals Without Studying Too Much (For Real)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:12+00:00",
@@ -1036,7 +1036,7 @@
   },
   {
    "id": "F85fEBVWvzI",
-   "title": "We were wrong about the Big Bang (James Webb relaunches EVERYTHING)",
+   "title": "We Were Wrong About the BIG BANG (James Webb Reopens EVERYTHING)",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:12+00:00",
@@ -1060,7 +1060,7 @@
   },
   {
    "id": "6loO1gjxHTw",
-   "title": "Le JOUR où NOUS N’AVIONS AUCUNE CHANCE (Chelyabinsk, 2013)",
+   "title": "The DAY We DIDN'T Stand a CHANCE (Chelyabinsk, 2013)",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:11+00:00",
@@ -1332,7 +1332,7 @@
   },
   {
    "id": "kXlJdMx-YTY",
-   "title": "5 choses que j'aurais aimé savoir avant la FAC",
+   "title": "5 Things I Wish I Knew Before College",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:28+00:00",
@@ -1348,7 +1348,7 @@
   },
   {
    "id": "yT-euvETjLM",
-   "title": "Why won't Earth end up like Venus?",
+   "title": "Why Earth WON'T End Up Like Venus",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T04:09:28+00:00",
@@ -1372,7 +1372,7 @@
   },
   {
    "id": "7YWRjug6KSY",
-   "title": "Le SEUL DÉTAIL qui T'empêche de Réussir Ta vie en 2026",
+   "title": "The ONLY DETAIL Holding You Back From Success in 2026",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:27+00:00",
@@ -1412,7 +1412,7 @@
   },
   {
    "id": "oLmyX8r2oIU",
-   "title": "CETTE VIDÉO VA TESTER TON FOCUS #2 (j'arrête tout sur YouTube)",
+   "title": "THIS VIDEO WILL TEST YOUR FOCUS #2 (I'm quitting everything on YouTube)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:26+00:00",
@@ -1500,7 +1500,7 @@
   },
   {
    "id": "XeLy-m8aE8g",
-   "title": "Why YOU will NEVER find EARTH (The trap of the void)",
+   "title": "Why YOU Would NEVER Find EARTH Again (The trap of the void)",
    "channel": "Christophe Pauly",
    "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T04:09:24+00:00",
@@ -1564,7 +1564,7 @@
   },
   {
    "id": "wC9jgMhoZYs",
-   "title": "Tuto : comment détruire sa vie.",
+   "title": "Tutorial: How to ruin your life.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:22+00:00",
@@ -1644,7 +1644,7 @@
   },
   {
    "id": "VfJq-hfXpmE",
-   "title": "Si Tu Passes Tes Nuits à Réfléchir, regarde cette vidéo",
+   "title": "If You Spend Your Nights Overthinking, Watch This Video",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:20+00:00",
@@ -2196,7 +2196,7 @@
   },
   {
    "id": "uGtj6ZSgYNk",
-   "title": "Le paradoxe qui brise les lois de la physique",
+   "title": "The paradox that breaks the laws of physics",
    "channel": "Sol",
    "channelId": "UCMBiznNtMEg7MRiMex_51GQ",
    "published": "2025-01-29T18:04:37+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-17T10:25:05+00:00"
+ "updated": "2026-12-17T16:51:12+00:00"
 }
