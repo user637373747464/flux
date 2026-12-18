@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "yal4gskbCS8",
+   "title": "Your brain is aging faster than you think",
+   "channel": "Céline De Luca | Memory Athlete",
+   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
+   "published": "2026-12-18T17:51:56+00:00",
+   "short": false
+  },
+  {
    "id": "wNnWWAAkMFI",
    "title": "Your Intelligence Level Says Everything About You",
    "channel": "Laganne",
@@ -156,7 +164,7 @@
   },
   {
    "id": "m5DndybxXX0",
-   "title": "The Most Pathetic Villain: Doom",
+   "title": "The PERFECT Villain: DOOM",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-17T16:58:05+00:00",
@@ -308,7 +316,7 @@
   },
   {
    "id": "gd2KyBM6awU",
-   "title": "The Most Common Habit of the Century",
+   "title": "The Movie That Forces You to Listen",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-11T17:45:39+00:00",
@@ -352,14 +360,6 @@
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-09T15:34:33+00:00",
-   "short": false
-  },
-  {
-   "id": "ecbI60rNpqQ",
-   "title": "7 Tips to Remember Better (Without Memory Techniques!)",
-   "channel": "Céline De Luca | Memory Athlete",
-   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
-   "published": "2026-12-09T15:34:32+00:00",
    "short": false
   },
   {
@@ -964,7 +964,7 @@
   },
   {
    "id": "RpVJVUGfu1Q",
-   "title": "He Dominated the World Starting From Zero (and how you can too)",
+   "title": "Il a Dominé le Monde en Partant de Zéro (et comment faire pareil)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:17+00:00",
@@ -1012,7 +1012,7 @@
   },
   {
    "id": "SE55b7XQK8c",
-   "title": "You're not lost. You're just doubting.",
+   "title": "T'es pas perdu. T'es Juste en train de Douter",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:15+00:00",
@@ -1084,7 +1084,7 @@
   },
   {
    "id": "wKzqt8_w-_M",
-   "title": "How to Pass Your Finals Without Studying Too Much (For Real)",
+   "title": "Réussir son BAC sans trop Réviser (pour de vrai)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:12+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-18T12:29:36+00:00"
+ "updated": "2026-12-18T17:51:56+00:00"
 }
