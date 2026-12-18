@@ -18,7 +18,7 @@
   },
   "@laganne": {
    "id": "UCf9h3TSEiAiwubyWpLUtdwg",
-   "name": "Laganne  "
+   "name": "Laganne"
   },
   "@Christophe_Pauly": {
    "id": "UCcvVoqf_M5i1YpILNu58tBw",
@@ -43,9 +43,121 @@
  },
  "videos": [
   {
+   "id": "wNnWWAAkMFI",
+   "title": "Ton Niveau D'intelligence Dit Tout Sur Toi",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:14+00:00",
+   "short": false
+  },
+  {
+   "id": "yWPOfiEN3aA",
+   "title": "Le Méchant Le Plus Parfait : Syndrome",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:13+00:00",
+   "short": false
+  },
+  {
+   "id": "BvYzzJ20bbk",
+   "title": "Pourquoi Tu N'aimes Pas Ta Tête",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:12+00:00",
+   "short": false
+  },
+  {
+   "id": "Ldm6pUWi9Lc",
+   "title": "Le Film Qui Croit En Ton Intelligence",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:11+00:00",
+   "short": false
+  },
+  {
+   "id": "30Wn_cbJPKw",
+   "title": "Pourquoi Il Ne Faut JAMAIS Gagner Au Loto",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:10+00:00",
+   "short": false
+  },
+  {
+   "id": "O1T3So69zMA",
+   "title": "Le Méchant Le Plus Parfait : Anakin Skywalker",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:09+00:00",
+   "short": false
+  },
+  {
+   "id": "HdZVZLbwrvw",
+   "title": "Le Paradoxe de l'Argent Infini",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:08+00:00",
+   "short": false
+  },
+  {
+   "id": "zPYZXDuP7zQ",
+   "title": "Le Méchant Le Plus Parfait : Stephen De Django Unchained",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:07+00:00",
+   "short": false
+  },
+  {
+   "id": "7X1zAAX8FEY",
+   "title": "Ton Âge Dit Tout Sur Toi",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:06+00:00",
+   "short": false
+  },
+  {
+   "id": "b-3UFZzPR_M",
+   "title": "Le Film Qui Ment à Son Audience",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:05+00:00",
+   "short": false
+  },
+  {
+   "id": "aSITVezTlJY",
+   "title": "Pourquoi Tout le Monde Se Croit Spécial ?",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:04+00:00",
+   "short": false
+  },
+  {
+   "id": "oR7QtAfNFVQ",
+   "title": "Le Méchant Le Plus Parfait : Walter White de Breaking Bad",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:03+00:00",
+   "short": false
+  },
+  {
+   "id": "TS8MkBMoK2M",
+   "title": "Le Grand Génie D’Every Everywhere All at Once",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:02+00:00",
+   "short": false
+  },
+  {
+   "id": "yae4NU_uFs4",
+   "title": "Le Méchant Le Plus Parfait : Tai Lung de Kung Fu Panda",
+   "channel": "Laganne",
+   "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
+   "published": "2026-12-18T00:40:01+00:00",
+   "short": false
+  },
+  {
    "id": "m5DndybxXX0",
-   "title": "Le Méchant Le Plus PARFAIT : DOOM (Sans Spoilers)",
-   "channel": "Laganne  ",
+   "title": "Le Méchant Le Plus PARFAIT : DOOM",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-17T16:58:05+00:00",
    "short": false
@@ -188,7 +300,7 @@
   },
   {
    "id": "vOpAb_RVXm8",
-   "title": "The \"Zipper\" Syndrome: Why You Lose Your Words",
+   "title": "Understanding vs. Explaining: Why You Get Stuck (and How to Fix It)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-12T04:34:53+00:00",
@@ -197,7 +309,7 @@
   {
    "id": "gd2KyBM6awU",
    "title": "L'Habitude La Plus Répandue Du Siècle",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-11T17:45:39+00:00",
    "short": false
@@ -293,7 +405,7 @@
   {
    "id": "kUgwr94Fjok",
    "title": "Le Méchant Le Plus PARFAIT : Le Loup De Wall Street",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-04T17:41:45+00:00",
    "short": false
@@ -557,7 +669,7 @@
   {
    "id": "UN7o8IYPiD0",
    "title": "Pourquoi Il Ne Faut JAMAIS Tomber Amoureux Trop Vite",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-11-20T18:42:16+00:00",
    "short": false
@@ -653,7 +765,7 @@
   {
    "id": "os2K2V25et0",
    "title": "Le Méchant Le Plus PARFAIT : Odin de God of War",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-11-06T17:29:18+00:00",
    "short": false
@@ -852,7 +964,7 @@
   },
   {
    "id": "RpVJVUGfu1Q",
-   "title": "He Dominated the World Starting From Zero (and how you can too)",
+   "title": "Il a Dominé le Monde en Partant de Zéro (et comment faire pareil)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:17+00:00",
@@ -1525,7 +1637,7 @@
   {
    "id": "akdVuO3tHno",
    "title": "Le Plus Intelligent Des Films De C*n",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-23T17:59:47+00:00",
    "short": false
@@ -1589,7 +1701,7 @@
   {
    "id": "vUYawPt28Ws",
    "title": "Pourquoi Zuko est le meilleur personnage d'Avatar",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-09T16:46:53+00:00",
    "short": false
@@ -1661,7 +1773,7 @@
   {
    "id": "P41VKcpBB3Y",
    "title": "Le Méchant Le Plus PARFAIT : Griffith de Berserk",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-09-25T16:30:11+00:00",
    "short": false
@@ -1717,7 +1829,7 @@
   {
    "id": "2BYNQo_1ekk",
    "title": "Le Film Pour Mentir Comme Un Pro",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-09-11T16:00:02+00:00",
    "short": false
@@ -1749,7 +1861,7 @@
   {
    "id": "AZlmqO3vjFo",
    "title": "Pourquoi Jaime Lannister est le meilleur personnage de Game of Thrones",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-08-28T17:45:14+00:00",
    "short": false
@@ -1805,7 +1917,7 @@
   {
    "id": "mSLc5q0-0UI",
    "title": "Le Méchant Le Plus PARFAIT : Titan de Megamind",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-08-14T16:14:58+00:00",
    "short": false
@@ -1837,7 +1949,7 @@
   {
    "id": "nsrM1wF-xUI",
    "title": "Le Film Qui a Énervé Son Audience",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-07-31T16:16:57+00:00",
    "short": false
@@ -1869,7 +1981,7 @@
   {
    "id": "HdpmqRzGMuA",
    "title": "Le Déclin Moral Des Super-Héros",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-07-17T16:31:40+00:00",
    "short": false
@@ -1909,7 +2021,7 @@
   {
    "id": "iuecJgbifz0",
    "title": "Le Méchant Le Plus PARFAIT : Anton Chigurh",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-06-19T16:31:39+00:00",
    "short": false
@@ -1925,7 +2037,7 @@
   {
    "id": "CvfJVymb-lM",
    "title": "Comment Arrêter De Se Prendre La Tête ?",
-   "channel": "Laganne  ",
+   "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-06-05T16:30:28+00:00",
    "short": false
@@ -2099,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-17T21:04:46+00:00"
+ "updated": "2026-12-18T00:40:29+00:00"
 }
