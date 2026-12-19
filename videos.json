@@ -43,8 +43,16 @@
  },
  "videos": [
   {
+   "id": "_probsf9bD8",
+   "title": "Von Neumann Probe",
+   "channel": "Christophe Pauly",
+   "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
+   "published": "2026-12-19T17:20:15+00:00",
+   "short": false
+  },
+  {
    "id": "yal4gskbCS8",
-   "title": "Ton cerveau atteint son sommet à 27 ans. Et après ?",
+   "title": "Your brain is aging faster than you think",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-18T17:51:56+00:00",
@@ -164,7 +172,7 @@
   },
   {
    "id": "m5DndybxXX0",
-   "title": "The Most Pathetic Villain: Doom",
+   "title": "The PERFECT Villain: DOOM",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-17T16:58:05+00:00",
@@ -308,7 +316,7 @@
   },
   {
    "id": "vOpAb_RVXm8",
-   "title": "Comprendre vs Expliquer : pourquoi tu bloques (et comment corriger)",
+   "title": "Understanding vs. Explaining: Why You Get Stuck (and How to Fix It)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-12T04:34:53+00:00",
@@ -316,7 +324,7 @@
   },
   {
    "id": "gd2KyBM6awU",
-   "title": "The Most Common Habit of the Century",
+   "title": "\"You're Not Much of a Talker, Are You\"",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-11T17:45:39+00:00",
@@ -340,7 +348,7 @@
   },
   {
    "id": "_GT84ntTfSc",
-   "title": "Mémoriser ses livres sans prendre de notes, c'est possible ?",
+   "title": "Is it possible to memorize your books without taking notes?",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-09T15:34:35+00:00",
@@ -348,7 +356,7 @@
   },
   {
    "id": "fXg0P_0UzIo",
-   "title": "Tête en l'air ? Cette méthode a sauvé ma vie !",
+   "title": "Scatterbrained? This Method Saved My Life!",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-09T15:34:34+00:00",
@@ -388,7 +396,7 @@
   },
   {
    "id": "kBjfJi81tlI",
-   "title": "Mémoire : l'habitude que j'aurais dû commencer plus tôt",
+   "title": "Memory: The habit I should have started sooner",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-12-04T18:57:40+00:00",
@@ -516,7 +524,7 @@
   },
   {
    "id": "Aan6PmLr9Ig",
-   "title": "Voici comment j'ai (presque) arrêté de réviser",
+   "title": "How I (almost) stopped studying",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-27T18:29:57+00:00",
@@ -556,7 +564,7 @@
   },
   {
    "id": "ZKnQp7iXqHE",
-   "title": "J'ai re-programmé mon cerveau en 21 jours (grâce au neurofeedback)",
+   "title": "I Reprogrammed My Brain in 21 Days (Using Neurofeedback)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-24T21:33:24+00:00",
@@ -572,7 +580,7 @@
   },
   {
    "id": "8rciQowBFBE",
-   "title": "Pourquoi certaines personnes apprennent si vite (et ce n’est pas une question d’intelligence)",
+   "title": "Why Some People Learn So Fast (And It’s Not About Intelligence)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:39:04+00:00",
@@ -580,7 +588,7 @@
   },
   {
    "id": "33Q_j1MrB18",
-   "title": "Comment developper son intelligence ?",
+   "title": "How to Actually Become More Intelligent",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:39:03+00:00",
@@ -588,7 +596,7 @@
   },
   {
    "id": "4fPqA6chIbY",
-   "title": "7 habitudes qui détruisent ta mémoire (sans que tu t’en rendes compte)",
+   "title": "7 habits that destroy your memory (without you even realizing it)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:39:02+00:00",
@@ -596,7 +604,7 @@
   },
   {
    "id": "O8oODi0ViL0",
-   "title": "La vérité sur la Mémoire Photographique",
+   "title": "The Truth About Photographic Memory",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:39:01+00:00",
@@ -604,7 +612,7 @@
   },
   {
    "id": "x_oa3PgnVfA",
-   "title": "30 Jours pour reprendre le Contrôle de son Cerveau",
+   "title": "30 Days to Regain Control of Your Brain",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:39:00+00:00",
@@ -612,7 +620,7 @@
   },
   {
    "id": "jDs-2vSwZVw",
-   "title": "Participer à sa première Compétition de Mémoire (pour débutant!)",
+   "title": "Participate in your first Memory Competition (for beginners!)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:59+00:00",
@@ -620,7 +628,7 @@
   },
   {
    "id": "nc3bWVwEYRA",
-   "title": "Quand devient-on \"trop vieux\" pour apprendre ?",
+   "title": "When do you become \"too old\" to learn?",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:58+00:00",
@@ -628,7 +636,7 @@
   },
   {
    "id": "rfcG74s14l8",
-   "title": "Le secret des champions de mémoire contre l’IA",
+   "title": "The Secret of Memory Champions Against AI",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:57+00:00",
@@ -772,7 +780,7 @@
   },
   {
    "id": "igPX0o3Aqvg",
-   "title": "J’ai crée l’app PARFAITE pour apprendre une langue (avec Atoms)",
+   "title": "I built the PERFECT language learning app (with Atoms)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-06T15:15:21+00:00",
@@ -892,7 +900,7 @@
   },
   {
    "id": "4ytaQw6vPus",
-   "title": "Donnez-moi 8 minutes et vous retiendrez n'importe quoi",
+   "title": "Give me 8 minutes and you’ll remember anything",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-10-29T16:00:00+00:00",
@@ -940,7 +948,7 @@
   },
   {
    "id": "HWTLM_lmUBU",
-   "title": "Ce Phénomène est en train de Détruire L'Homme Moderne",
+   "title": "This Phenomenon Is Destroying Modern Man",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:18+00:00",
@@ -1060,7 +1068,7 @@
   },
   {
    "id": "QF9oVrNzcKQ",
-   "title": "Pourquoi T'as l'impression de Subir ta vie ?",
+   "title": "Why do you feel like you're just enduring your life?",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:13+00:00",
@@ -1084,7 +1092,7 @@
   },
   {
    "id": "wKzqt8_w-_M",
-   "title": "Réussir son BAC sans trop Réviser (pour de vrai)",
+   "title": "How to Pass Your Finals Without Studying Too Much (For Real)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:12+00:00",
@@ -1103,14 +1111,6 @@
    "title": "Qui choisirez-vous de tuer ?",
    "channel": "Lacrimosophia",
    "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
-   "published": "2026-10-26T09:59:11+00:00",
-   "short": false
-  },
-  {
-   "id": "6loO1gjxHTw",
-   "title": "The DAY We DIDN'T Stand a CHANCE (Chelyabinsk, 2013)",
-   "channel": "Christophe Pauly",
-   "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
    "published": "2026-10-26T09:59:11+00:00",
    "short": false
   },
@@ -1292,7 +1292,7 @@
   },
   {
    "id": "S4-PePyObDA",
-   "title": "I TESTED Every Productivity Hack (So You Don't Have To)",
+   "title": "J'ai TESTÉ Tous les Hacks de Productivité (pour que tu n'aies pas à le faire)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:29+00:00",
@@ -1356,7 +1356,7 @@
   },
   {
    "id": "7YWRjug6KSY",
-   "title": "Le SEUL DÉTAIL qui T'empêche de Réussir Ta vie en 2026",
+   "title": "The ONLY DETAIL Holding You Back From Success in 2026",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:27+00:00",
@@ -1652,7 +1652,7 @@
   },
   {
    "id": "smVgUlz-Y9c",
-   "title": "La méthode que j'utilise pour entrer en concentration profonde",
+   "title": "The Method I Use to Enter Deep Concentration",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-10-23T14:15:22+00:00",
@@ -1668,7 +1668,7 @@
   },
   {
    "id": "8KmdWbeZbSk",
-   "title": "Arrêtez d'attendre la motivation pour étudier (faites plutôt ça)",
+   "title": "Stop waiting for motivation to study (do this instead)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-10-16T14:15:14+00:00",
@@ -1716,7 +1716,7 @@
   },
   {
    "id": "U-XnUQsZrX8",
-   "title": "L'exercice le plus simple du monde pour améliorer votre mémoire",
+   "title": "The Easiest Exercise in the World to Improve Your Memory",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-10-09T14:15:32+00:00",
@@ -1740,7 +1740,7 @@
   },
   {
    "id": "qzE2JOoTNbg",
-   "title": "Comment retenir presque tout ce que vous lisez (sans notes, sans relire et sans techniques)",
+   "title": "How to Remember Almost Everything You Read (No Notes, No Re-reading, and No Techniques)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-10-02T14:30:22+00:00",
@@ -1780,7 +1780,7 @@
   },
   {
    "id": "4hXDqg1aP_U",
-   "title": "Si j'étais étudiante, voici le process que j'utiliserais (rappels espacés, concentration, etc...)",
+   "title": "If I Were a Student, This Is the Process I’d Use (Spaced Repetition, Focus, etc.)",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-09-25T14:00:33+00:00",
@@ -1820,7 +1820,7 @@
   },
   {
    "id": "iOmIDnWb4wA",
-   "title": "Les shorts, reels, tiktok,... sont-ils en train de détruire notre cerveau ?",
+   "title": "Are Shorts, Reels, and TikTok destroying our brains?",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-09-11T16:00:29+00:00",
@@ -1844,7 +1844,7 @@
   },
   {
    "id": "Udk_BWSA3JY",
-   "title": "Si je devais recommencer mes études, je ferais exactement ça",
+   "title": "If I Had to Start My Studies Over, I Would Do Exactly This",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-09-04T14:30:20+00:00",
@@ -1868,7 +1868,7 @@
   },
   {
    "id": "4h1f-_GMkP8",
-   "title": "Si je devais apprendre une langue de zéro, voici ma stratégie",
+   "title": "If I Had to Learn a Language from Scratch, Here Is My Strategy",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-08-28T14:30:29+00:00",
@@ -1892,7 +1892,7 @@
   },
   {
    "id": "W5sIythWU4Y",
-   "title": "Voici comment rendre les études plus ADDICTIVES que TikTok",
+   "title": "How to make studying more ADDICTIVE than TikTok",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-08-21T14:00:09+00:00",
@@ -1924,7 +1924,7 @@
   },
   {
    "id": "-lBI3n-6UDw",
-   "title": "Pourquoi votre cerveau choisit d’oublier ce que vous apprenez",
+   "title": "Why Your Brain Chooses to Forget What You Learn",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-08-14T14:00:06+00:00",
@@ -1940,7 +1940,7 @@
   },
   {
    "id": "ZkvyauNjBHM",
-   "title": "J’ai étudié la mémoire pendant 10 ans : voici comment apprendre n'importe quoi rapidement",
+   "title": "I Studied Memory for 10 Years: Here’s How to Learn Anything Quickly",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-08-07T14:00:10+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-19T12:40:57+00:00"
+ "updated": "2026-12-19T17:20:15+00:00"
 }
