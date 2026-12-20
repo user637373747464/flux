@@ -43,6 +43,126 @@
  },
  "videos": [
   {
+   "id": "4M-j4RKawy4",
+   "title": "Les trois épreuves de l’homme lucide",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:52+00:00",
+   "short": false
+  },
+  {
+   "id": "PyCid-1nc7o",
+   "title": "L'Empreinte de Dieu",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:51+00:00",
+   "short": false
+  },
+  {
+   "id": "AhpJilx9mxQ",
+   "title": "Pourquoi la souffrance ouvre les yeux ?",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:50+00:00",
+   "short": false
+  },
+  {
+   "id": "lRhSjkMg8R8",
+   "title": "La nostalgie d'un monde qui n'a jamais existé",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:49+00:00",
+   "short": false
+  },
+  {
+   "id": "aqz_iw7svxM",
+   "title": "La théorie de la boîte",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:48+00:00",
+   "short": false
+  },
+  {
+   "id": "SXAcXULIAvQ",
+   "title": "La solitude, ma plus fidèle amie",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:47+00:00",
+   "short": false
+  },
+  {
+   "id": "DdBz-Mu1nis",
+   "title": "L'opportunité du chaos",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:46+00:00",
+   "short": false
+  },
+  {
+   "id": "tnXKZkHFMEM",
+   "title": "Plus on est conscient, plus on est désespéré ?",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:45+00:00",
+   "short": false
+  },
+  {
+   "id": "t_BEWFYN7l4",
+   "title": "Détruire son identité",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:44+00:00",
+   "short": false
+  },
+  {
+   "id": "7gljfQuziVo",
+   "title": "Qui choisirez-vous de tuer ?",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:43+00:00",
+   "short": false
+  },
+  {
+   "id": "AVzkp95T8NQ",
+   "title": "Se libérer de son fardeau",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:42+00:00",
+   "short": false
+  },
+  {
+   "id": "x0pN_VMFsII",
+   "title": "Le silence de la haine",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:41+00:00",
+   "short": false
+  },
+  {
+   "id": "nlkHpqZt3sI",
+   "title": "S'endetter pour être admiré",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:40+00:00",
+   "short": false
+  },
+  {
+   "id": "mQlDoNeqLuI",
+   "title": "Les pires souffrances",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:39+00:00",
+   "short": false
+  },
+  {
+   "id": "USq0Fcdvy44",
+   "title": "Se méfier des compliments de nos amis",
+   "channel": "Lacrimosophia",
+   "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
+   "published": "2026-12-20T14:45:38+00:00",
+   "short": false
+  },
+  {
    "id": "_probsf9bD8",
    "title": "ELON MUSK wants to build the MACHINE that could DESTROY the Universe",
    "channel": "Christophe Pauly",
@@ -76,7 +196,7 @@
   },
   {
    "id": "BvYzzJ20bbk",
-   "title": "Why Don't You Like Your Head",
+   "title": "Why You Think You Look Ugly in Photos",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-18T00:40:12+00:00",
@@ -108,7 +228,7 @@
   },
   {
    "id": "HdZVZLbwrvw",
-   "title": "The Paradox of Infinite Money",
+   "title": "What If You Never Had to Work Again?",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-18T00:40:08+00:00",
@@ -124,7 +244,7 @@
   },
   {
    "id": "7X1zAAX8FEY",
-   "title": "Your Age Says Everything About You",
+   "title": "The Worst Age of Your Life",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-18T00:40:06+00:00",
@@ -172,7 +292,7 @@
   },
   {
    "id": "m5DndybxXX0",
-   "title": "The Most Pathetic Villain in Marvel",
+   "title": "Marvel's Most Pathetic Villain",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-17T16:58:05+00:00",
@@ -324,7 +444,7 @@
   },
   {
    "id": "gd2KyBM6awU",
-   "title": "\"You're Not Much of a Talker, Are You\"",
+   "title": "What if you were nothing special?",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-11T17:45:39+00:00",
@@ -636,7 +756,7 @@
   },
   {
    "id": "rfcG74s14l8",
-   "title": "Le secret des champions de mémoire contre l’IA",
+   "title": "The Secret of Memory Champions Against AI",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:57+00:00",
@@ -676,7 +796,7 @@
   },
   {
    "id": "UN7o8IYPiD0",
-   "title": "How to tell if it’s love",
+   "title": "How to know if it's love",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-11-20T18:42:16+00:00",
@@ -980,7 +1100,7 @@
   },
   {
    "id": "SE55b7XQK8c",
-   "title": "T'es pas perdu. T'es Juste en train de Douter",
+   "title": "You're not lost. You're just doubting.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:15+00:00",
@@ -1468,7 +1588,7 @@
   },
   {
    "id": "vUYawPt28Ws",
-   "title": "Why Zuko is the best character in Avatar",
+   "title": "The Best Redemption Arc Ever Written",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-10-09T16:46:53+00:00",
@@ -1604,7 +1724,7 @@
   },
   {
    "id": "2BYNQo_1ekk",
-   "title": "The Movie to Lie Like a Pro",
+   "title": "The Best Liars Never Lie",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-09-11T16:00:02+00:00",
@@ -2091,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-20T08:26:03+00:00"
+ "updated": "2026-12-20T14:46:07+00:00"
 }
