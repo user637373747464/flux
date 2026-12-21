@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "NvPB_EVWQJM",
+   "title": "The Psychology of INFLUENCE (And How to Utilize It)",
+   "channel": "Power IQ",
+   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
+   "published": "2026-12-21T17:49:24+00:00",
+   "short": false
+  },
+  {
    "id": "4M-j4RKawy4",
    "title": "Les trois épreuves de l’homme lucide",
    "channel": "Lacrimosophia",
@@ -292,7 +300,7 @@
   },
   {
    "id": "m5DndybxXX0",
-   "title": "The Most Human Villain in Marvel",
+   "title": "Marvel's Most Pathetic Villain",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-17T16:58:05+00:00",
@@ -444,7 +452,7 @@
   },
   {
    "id": "gd2KyBM6awU",
-   "title": "The Fear of Becoming Yourself",
+   "title": "You're Not Much of a Talker, Are You?",
    "channel": "Laganne",
    "channelId": "UCf9h3TSEiAiwubyWpLUtdwg",
    "published": "2026-12-11T17:45:39+00:00",
@@ -995,14 +1003,6 @@
    "short": false
   },
   {
-   "id": "huKC0ZY6L_s",
-   "title": "How to Outsmart EVERYONE Like Dr. Frost (Nambong Baek Analysis)",
-   "channel": "Power IQ",
-   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
-   "published": "2026-10-30T20:40:58+00:00",
-   "short": false
-  },
-  {
    "id": "6A5OsbyFwwE",
    "title": "Every Type of INTELLIGENCE Explained (And How to Improve Them)",
    "channel": "Power IQ",
@@ -1100,7 +1100,7 @@
   },
   {
    "id": "SE55b7XQK8c",
-   "title": "T'es pas perdu. T'es Juste en train de Douter",
+   "title": "You're not lost. You're just doubting.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:15+00:00",
@@ -1308,7 +1308,7 @@
   },
   {
    "id": "7YWRjug6KSY",
-   "title": "Le SEUL DÉTAIL qui T'empêche de Réussir Ta vie en 2026",
+   "title": "The ONLY DETAIL Holding You Back From Success in 2026",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:27+00:00",
@@ -1428,7 +1428,7 @@
   },
   {
    "id": "wC9jgMhoZYs",
-   "title": "Tuto : comment détruire sa vie.",
+   "title": "Tutorial: How to ruin your life.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:22+00:00",
@@ -1476,7 +1476,7 @@
   },
   {
    "id": "VfJq-hfXpmE",
-   "title": "If You Spend Your Nights Overthinking, Watch This Video",
+   "title": "Si Tu Passes Tes Nuits à Réfléchir, regarde cette vidéo",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:20+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-21T07:56:41+00:00"
+ "updated": "2026-12-21T17:49:24+00:00"
 }
