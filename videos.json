@@ -43,8 +43,16 @@
  },
  "videos": [
   {
+   "id": "sFORvtdpowM",
+   "title": "Learning Anything From Scratch: My 1-Page Method",
+   "channel": "Céline De Luca | Memory Athlete",
+   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
+   "published": "2026-12-22T20:45:34+00:00",
+   "short": false
+  },
+  {
    "id": "NvPB_EVWQJM",
-   "title": "The Psychology of INFLUENCE (And How to Utilize It)",
+   "title": "The COMPLETE Guide to INFLUENCE SKILLS",
    "channel": "Power IQ",
    "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
    "published": "2026-12-21T17:49:24+00:00",
@@ -491,14 +499,6 @@
    "short": false
   },
   {
-   "id": "s1fKts5daVM",
-   "title": "Lire plus de livres en 2026 : la méthode que personne ne t'a montrée",
-   "channel": "Céline De Luca | Memory Athlete",
-   "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
-   "published": "2026-12-09T15:34:33+00:00",
-   "short": false
-  },
-  {
    "id": "8iWpBiAg_uI",
    "title": "We were wrong about the VOID (it can create MATTER)",
    "channel": "Christophe Pauly",
@@ -764,7 +764,7 @@
   },
   {
    "id": "rfcG74s14l8",
-   "title": "Le secret des champions de mémoire contre l’IA",
+   "title": "The Secret of Memory Champions Against AI",
    "channel": "Céline De Luca | Memory Athlete",
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-11-23T03:38:57+00:00",
@@ -1148,7 +1148,7 @@
   },
   {
    "id": "wKzqt8_w-_M",
-   "title": "Réussir son BAC sans trop Réviser (pour de vrai)",
+   "title": "How to Pass Your Finals Without Studying Too Much (For Real)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:12+00:00",
@@ -1332,7 +1332,7 @@
   },
   {
    "id": "oLmyX8r2oIU",
-   "title": "THIS VIDEO WILL TEST YOUR FOCUS #2 (I'm quitting everything on YouTube)",
+   "title": "CETTE VIDÉO VA TESTER TON FOCUS #2 (j'arrête tout sur YouTube)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:26+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-22T14:54:51+00:00"
+ "updated": "2026-12-22T20:45:34+00:00"
 }
