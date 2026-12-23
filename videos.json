@@ -43,6 +43,70 @@
  },
  "videos": [
   {
+   "id": "YGCrQXV6Mrs",
+   "title": "One Virus Against 1,000,000 Players",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:25+00:00",
+   "short": false
+  },
+  {
+   "id": "m7TUewww3fo",
+   "title": "Serina - The Incredible Planet of Birds",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:24+00:00",
+   "short": false
+  },
+  {
+   "id": "ascVblx82Nk",
+   "title": "1.000.000",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:23+00:00",
+   "short": false
+  },
+  {
+   "id": "pbCaHj86KLE",
+   "title": "An o̶̪̪̓͘ṛ̶̱͒͛d̴̞̙̾̑i̸͕͘͘n̵͉̪̔̍ä̶̖r̴̨̤̃͂y̴͈̳͋͠ visit to the museum of oblivion.",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:22+00:00",
+   "short": false
+  },
+  {
+   "id": "ZP7T6WAK3Ow",
+   "title": "The existential horror of the paperclip factory.",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:21+00:00",
+   "short": false
+  },
+  {
+   "id": "eMn43As24Bo",
+   "title": "The Game of Life.",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:20+00:00",
+   "short": false
+  },
+  {
+   "id": "s47X4a2OjYA",
+   "title": "FAKER [EP. 2] : The Generation of Miracles.",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:19+00:00",
+   "short": false
+  },
+  {
+   "id": "d_WjOBeLVn0",
+   "title": "FAKER [EP. 1] : The rise of a League of Legends genius.",
+   "channel": "EGO",
+   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
+   "published": "2026-12-23T20:44:18+00:00",
+   "short": false
+  },
+  {
    "id": "eGFQCV2tTJY",
    "title": "How could you not play Geometry Dash?",
    "channel": "TRY",
@@ -1451,14 +1515,6 @@
    "short": false
   },
   {
-   "id": "PUVRiOotfyE",
-   "title": "EGO x WWF - Lettre d'amour à l'espoir",
-   "channel": "EGO",
-   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
-   "published": "2026-10-12T09:01:42+00:00",
-   "short": true
-  },
-  {
    "id": "Nq4ZnnsCn30",
    "title": "Un humain sur trois a un parasite dans le cerveau",
    "channel": "Sol",
@@ -1497,14 +1553,6 @@
    "channelId": "UCq4yubqNen3DFZjYLXR9huQ",
    "published": "2026-10-09T14:15:32+00:00",
    "short": false
-  },
-  {
-   "id": "qDVOjcSnPwI",
-   "title": "Making-of B̲̬̔i̬̫̅b̩̳͂l̢̫̔i̩͂̕o̱̗̓t̺̳̽ḧ͇̾è̓͛͆q̫̟̓u̦̩͆ë͇́ de Bab̭̃͛e̳̻̅ḽ̪̀",
-   "channel": "EGO",
-   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
-   "published": "2026-10-05T17:28:03+00:00",
-   "short": true
   },
   {
    "id": "gAOmC2zf5JI",
@@ -1883,14 +1931,6 @@
    "short": false
   },
   {
-   "id": "yxZIb6kxWug",
-   "title": "Petits secrets de la Disparition de corps",
-   "channel": "EGO",
-   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
-   "published": "2026-05-10T13:53:26+00:00",
-   "short": true
-  },
-  {
    "id": "asLlDye1J5Q",
    "title": "Les Extraterrestres sont tous morts : la Théorie du Sommeil Éternel",
    "channel": "Sol",
@@ -1929,14 +1969,6 @@
    "channelId": "UCdV6JBe40vqPQOsG4boS5zQ",
    "published": "2026-03-27T14:04:11+00:00",
    "short": false
-  },
-  {
-   "id": "wulf4YjmvfE",
-   "title": "Making-of - FAKER 🐐",
-   "channel": "EGO",
-   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
-   "published": "2026-03-20T17:29:05+00:00",
-   "short": true
   },
   {
    "id": "GnmzcahoJ18",
@@ -2033,22 +2065,6 @@
    "channelId": "UC6qIbVFPyRBXBkcav0Ar0yw",
    "published": "2025-11-17T17:43:52+00:00",
    "short": false
-  },
-  {
-   "id": "Q8QNc5-ARBQ",
-   "title": "[2/2] Making of \" Le jour où l'Homme a battu la machine\"",
-   "channel": "EGO",
-   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
-   "published": "2025-11-17T17:20:54+00:00",
-   "short": true
-  },
-  {
-   "id": "usg_GL_Pfg8",
-   "title": "[1/2] Making of \" Le jour où l'Homme a battu la machine\"",
-   "channel": "EGO",
-   "channelId": "UCxH16958KSxT4Z9yL_9JYtw",
-   "published": "2025-11-12T13:01:53+00:00",
-   "short": true
   },
   {
    "id": "xL53XwbXX0A",
@@ -2195,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-23T15:06:53+00:00"
+ "updated": "2026-12-23T20:44:34+00:00"
 }
