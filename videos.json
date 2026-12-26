@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "u61TLUMP_es",
+   "title": "How to Actually Achieve Your Goals in 2027 (Science Based)",
+   "channel": "Power IQ",
+   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
+   "published": "2026-12-26T18:54:16+00:00",
+   "short": false
+  },
+  {
    "id": "8vTZS1oTfkE",
    "title": "THIS is the Best Soccer Manga (Blue Lock)",
    "channel": "chris LR",
@@ -708,7 +716,7 @@
   },
   {
    "id": "B_jcoxVNITA",
-   "title": "Treat Business Like a Video Game and Become Free",
+   "title": "Vois le business comme un jeu-vidéo et deviens libre",
    "channel": "Lucas Hof",
    "channelId": "UCJoLShltMmdcYh7O4jikOgg",
    "published": "2026-11-28T01:38:31+00:00",
@@ -1067,14 +1075,6 @@
    "short": false
   },
   {
-   "id": "rVY2s1ZZWTw",
-   "title": "How to STRATEGIZE Like Napoleon Bonaparte (Crossing the Alps Analysis)",
-   "channel": "Power IQ",
-   "channelId": "UCQEa1EpSaGhjU-seeDM2Smw",
-   "published": "2026-10-30T20:40:59+00:00",
-   "short": false
-  },
-  {
    "id": "6A5OsbyFwwE",
    "title": "Every Type of INTELLIGENCE Explained (And How to Improve Them)",
    "channel": "Power IQ",
@@ -1396,7 +1396,7 @@
   },
   {
    "id": "wC9jgMhoZYs",
-   "title": "Tuto : comment détruire sa vie.",
+   "title": "Tutorial: How to ruin your life.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:22+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-26T14:03:15+00:00"
+ "updated": "2026-12-26T18:54:16+00:00"
 }
