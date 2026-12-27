@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "zMVsy-c2OcQ",
+   "title": "A version of you must die before 2027",
+   "channel": "Lucas Hof",
+   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
+   "published": "2026-12-27T20:10:26+00:00",
+   "short": false
+  },
+  {
    "id": "u61TLUMP_es",
    "title": "How to Actually Achieve Your Goals in 2027 (Science Based)",
    "channel": "Power IQ",
@@ -715,14 +723,6 @@
    "short": false
   },
   {
-   "id": "B_jcoxVNITA",
-   "title": "Treat Business Like a Video Game and Become Free",
-   "channel": "Lucas Hof",
-   "channelId": "UCJoLShltMmdcYh7O4jikOgg",
-   "published": "2026-11-28T01:38:31+00:00",
-   "short": false
-  },
-  {
    "id": "KnOauYNYgt4",
    "title": "The Bias That Makes People Want to Open Up to You",
    "channel": "chris LR",
@@ -1100,7 +1100,7 @@
   },
   {
    "id": "S7nItP_RUoY",
-   "title": "Tu parviens pas à être en couple et on va changer ça",
+   "title": "You Can't Stay in a Relationship and We're Going to Change That",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:19+00:00",
@@ -1116,7 +1116,7 @@
   },
   {
    "id": "HWTLM_lmUBU",
-   "title": "This Phenomenon Is Destroying Modern Man",
+   "title": "Ce Phénomène est en train de Détruire L'Homme Moderne",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:18+00:00",
@@ -1132,7 +1132,7 @@
   },
   {
    "id": "RpVJVUGfu1Q",
-   "title": "Il a Dominé le Monde en Partant de Zéro (et comment faire pareil)",
+   "title": "He Dominated the World Starting From Zero (and how you can too)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T09:59:17+00:00",
@@ -1284,7 +1284,7 @@
   },
   {
    "id": "S4-PePyObDA",
-   "title": "I TESTED Every Productivity Hack (So You Don't Have To)",
+   "title": "J'ai TESTÉ Tous les Hacks de Productivité (pour que tu n'aies pas à le faire)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-10-26T04:09:29+00:00",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-27T15:42:33+00:00"
+ "updated": "2026-12-27T20:10:26+00:00"
 }
