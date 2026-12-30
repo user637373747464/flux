@@ -43,6 +43,14 @@
  },
  "videos": [
   {
+   "id": "tTINqZeYMoc",
+   "title": "Warp drive Final",
+   "channel": "Christophe Pauly",
+   "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
+   "published": "2026-12-30T23:40:44+00:00",
+   "short": false
+  },
+  {
    "id": "SkPSGFUVmSE",
    "title": "Click here if you want to succeed in 2027",
    "channel": "chris LR",
@@ -132,7 +140,7 @@
   },
   {
    "id": "HWTLM_lmUBU",
-   "title": "Ce Phénomène est en train de Détruire L'Homme Moderne",
+   "title": "This Phenomenon Is Destroying Modern Man",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-12-29T16:34:45+00:00",
@@ -140,7 +148,7 @@
   },
   {
    "id": "RpVJVUGfu1Q",
-   "title": "Il a Dominé le Monde en Partant de Zéro (et comment faire pareil)",
+   "title": "He Dominated the World Starting From Zero (and how you can too)",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-12-29T16:34:44+00:00",
@@ -156,7 +164,7 @@
   },
   {
    "id": "SE55b7XQK8c",
-   "title": "T'es pas perdu. T'es Juste en train de Douter",
+   "title": "You're not lost. You're just doubting.",
    "channel": "chris LR",
    "channelId": "UCmeZlorLmoL_3hWkAeNX7-Q",
    "published": "2026-12-29T16:34:42+00:00",
@@ -1283,14 +1291,6 @@
    "short": false
   },
   {
-   "id": "F85fEBVWvzI",
-   "title": "We Were Wrong About the BIG BANG (James Webb Reopens EVERYTHING)",
-   "channel": "Christophe Pauly",
-   "channelId": "UCcvVoqf_M5i1YpILNu58tBw",
-   "published": "2026-10-26T09:59:12+00:00",
-   "short": false
-  },
-  {
    "id": "_95u9zo6hDE",
    "title": "Why AI ALIGNMENT is (Almost) IMPOSSIBLE (the hidden flaw)",
    "channel": "Christophe Pauly",
@@ -2211,5 +2211,5 @@
    "short": false
   }
  ],
- "updated": "2026-12-30T18:06:57+00:00"
+ "updated": "2026-12-30T23:40:44+00:00"
 }
